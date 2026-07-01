@@ -1,0 +1,147 @@
+{% extends "base.html" %} {% load static %} {% load i18n %}
+<!-- Banner -->
+{% block content %}
+<!-- Main -->
+<main>
+  <!-- Page Banner -->
+  <div class="page-banner overlay">
+    <picture class="media media-bg">
+      <source
+        media="(max-width: 575px)"
+        srcset="{% static 'assets/img/banner/page-banner-575.jpg' %}"
+      />
+      <source
+        media="(max-width: 991px)"
+        srcset="{% static 'assets/img/banner/page-banner-991.jpg' %}"
+      />
+      <img
+        src="{{image.price_img.url}}"
+        width="1920"
+        height="520"
+        loading="eager"
+        alt="Page Banner Image"
+      />
+    </picture>
+    <div class="page-banner-content">
+      <div class="container text-center">
+        <h1 class="heading text-80 fw-700" data-aos="fade-up">Tarification</h1>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Plan -->
+  <div class="pricing-plan mt-100">
+    <div class="container">
+      <div class="section-headings text-center">
+        <h2 class="heading text-50" data-aos="fade-up">
+          Une tarification claire
+        </h2>
+      </div>
+
+      <div class="section-content">
+        <div class="pricing-cards">
+          <div class="row product-grid justify-content-center">
+            <div class="col-12 col-lg-12 col-xl-12">
+              <div class="card-pricing radius18">
+                <div class="card-pricing-headings radius18" data-aos="fade-up">
+                  <h2 class="heading text-24">Offre Professionnelle</h2>
+                  <p class="text text-16">
+                    Une formule unique adaptée aux commerces de toutes tailles.
+                  </p>
+
+                  <div class="pricing-box">
+                    <span class="subheading text-50 fw-600">15 000 FCFA</span>
+                    <span class="subheading subheading-monthly text-16 fw-400">
+                      / mois
+                    </span>
+                  </div>
+
+                  <p class="text text-14 mt-2">
+                    Jusqu'à 2 boutiques incluses • +5 000 FCFA par boutique
+                    supplémentaire
+                  </p>
+                </div>
+
+                <ul class="text-lists list-unstyled">
+                  <li class="text-item text text-18">
+                    ✓ Jusqu'à 2 boutiques incluses
+                  </li>
+
+                  <li class="text-item text text-18">
+                    ✓ Gestion des ventes et des stocks
+                  </li>
+
+                  <li class="text-item text text-18">
+                    ✓ Gestion des clients et fournisseurs
+                  </li>
+
+                  <li class="text-item text text-18">
+                    ✓ Rapports et statistiques en temps réel
+                  </li>
+
+                  <li class="text-item text text-18">
+                    ✓ Accès multi-utilisateurs
+                  </li>
+
+                  <li class="text-item text text-18">✓ Support technique</li>
+
+                  <li class="text-item text text-18">
+                    ✓ +5 000 FCFA/mois à partir de la 3ᵉ boutique
+                  </li>
+                </ul>
+
+                <div class="pricing-example mt-4 p-3">
+                  <h5>Exemples de tarification</h5>
+
+                  <div
+                    class="d-flex justify-content-between py-2 border-bottom"
+                  >
+                    <span>1 à 2 boutiques</span>
+                    <strong>15 000 FCFA/mois</strong>
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between py-2 border-bottom"
+                  >
+                    <span>3 boutiques</span>
+                    <strong>20 000 FCFA/mois</strong>
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between py-2 border-bottom"
+                  >
+                    <span>4 boutiques</span>
+                    <strong>25 000 FCFA/mois</strong>
+                  </div>
+
+                  <div
+                    class="d-flex justify-content-between py-2 border-bottom"
+                  >
+                    <span>5 boutiques</span>
+                    <strong>30 000 FCFA/mois</strong>
+                  </div>
+
+                  <div class="d-flex justify-content-between py-2">
+                    <span>Boutique supplémentaire</span>
+                    <strong>+5 000 FCFA</strong>
+                  </div>
+                </div>
+
+                <div class="buttons mt-4" data-aos="fade-up">
+                  <a
+                    href="https://ankecrm.app/"
+                    target="_blank"
+                    class="button button--primary"
+                  >
+                    Commencer maintenant
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

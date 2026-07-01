@@ -1,0 +1,199 @@
+{% load static %}
+ <!-- Footer -->
+  <style>
+  /* Override Consulo's default footer grid to enforce 3/4 - 1/4 split */
+  @media (min-width: 992px) {
+    .footer-custom-row {
+      -ms-grid-columns: 3fr 1fr !important;
+      grid-template-columns: 3fr 1fr !important;
+      justify-content: stretch !important;
+      -ms-flex-pack: stretch !important;
+    }
+    .footer-custom-row > * {
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+  }
+</style>
+    <footer>
+      <!-- Footer Main -->
+      <div
+        class="footer-main footer-2 bg-contain"
+        style="background-image: url(/static/assets/img/footer/footer-bg-large.jpg)"
+      >
+        <div class="footer-top">
+          <div class="container-fluid">
+            <div class="row footer-custom-row">
+              <div class="col-12 col-md-9">
+                <div
+                  class="footer-widget footer-widget-brand"
+                  data-aos="fade-up"
+                  data-aos-anchor=".footer-top"
+                >
+                  <h6 class="heading text-75">Nous ne vendons pas un logiciel. Nous accompagnons des entrepreneurs vers leur réussite.</h6>
+                  <ul
+                    class="social-icons list-unstyled"
+                    data-aos="fade-up"
+                    data-aos-anchor=".footer-top"
+                  >
+                    <li>
+                      <a
+                        class="social-link text"
+                        href="{{contact.facebook}}"
+                      >
+                        <svg
+                          width="10"
+                          height="18"
+                          viewBox="0 0 10 18"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                        >
+                          <path
+                            d="M6.66634 10.2552H8.74967L9.58301 6.92188H6.66634V5.25521C6.66634 4.39739 6.66634 3.58854 8.33301 3.58854H9.58301V0.788625C9.31159 0.752583 8.28551 0.671875 7.20209 0.671875C4.94001 0.671875 3.33301 2.05259 3.33301 4.5883V6.92188H0.833008V10.2552H3.33301V17.3385H6.66634V10.2552Z"
+                            fill="currentColor"
+                          />
+                        </svg>
+                        <span class="visually-hidden">Facebook</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="social-link text"
+                        href="{{contact.whatsapp}}"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M476.9 161.1C435 119.1 379.2 96 319.9 96C197.5 96 97.9 195.6 97.9 318C97.9 357.1 108.1 395.3 127.5 429L96 544L213.7 513.1C246.1 530.8 282.6 540.1 319.8 540.1L319.9 540.1C442.2 540.1 544 440.5 544 318.1C544 258.8 518.8 203.1 476.9 161.1zM319.9 502.7C286.7 502.7 254.2 493.8 225.9 477L219.2 473L149.4 491.3L168 423.2L163.6 416.2C145.1 386.8 135.4 352.9 135.4 318C135.4 216.3 218.2 133.5 320 133.5C369.3 133.5 415.6 152.7 450.4 187.6C485.2 222.5 506.6 268.8 506.5 318.1C506.5 419.9 421.6 502.7 319.9 502.7zM421.1 364.5C415.6 361.7 388.3 348.3 383.2 346.5C378.1 344.6 374.4 343.7 370.7 349.3C367 354.9 356.4 367.3 353.1 371.1C349.9 374.8 346.6 375.3 341.1 372.5C308.5 356.2 287.1 343.4 265.6 306.5C259.9 296.7 271.3 297.4 281.9 276.2C283.7 272.5 282.8 269.3 281.4 266.5C280 263.7 268.9 236.4 264.3 225.3C259.8 214.5 255.2 216 251.8 215.8C248.6 215.6 244.9 215.6 241.2 215.6C237.5 215.6 231.5 217 226.4 222.5C221.3 228.1 207 241.5 207 268.8C207 296.1 226.9 322.5 229.6 326.2C232.4 329.9 268.7 385.9 324.4 410C359.6 425.2 373.4 426.5 391 423.9C401.7 422.3 423.8 410.5 428.4 397.5C433 384.5 433 373.4 431.6 371.1C430.3 368.6 426.6 367.2 421.1 364.5z"/></svg>
+                        <span class="visually-hidden">Whatsapp</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a class="social-link text" href="{{contact.tiktok}}">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M544.5 273.9C500.5 274 457.5 260.3 421.7 234.7L421.7 413.4C421.7 446.5 411.6 478.8 392.7 506C373.8 533.2 347.1 554 316.1 565.6C285.1 577.2 251.3 579.1 219.2 570.9C187.1 562.7 158.3 545 136.5 520.1C114.7 495.2 101.2 464.1 97.5 431.2C93.8 398.3 100.4 365.1 116.1 336C131.8 306.9 156.1 283.3 185.7 268.3C215.3 253.3 248.6 247.8 281.4 252.3L281.4 342.2C266.4 337.5 250.3 337.6 235.4 342.6C220.5 347.6 207.5 357.2 198.4 369.9C189.3 382.6 184.4 398 184.5 413.8C184.6 429.6 189.7 444.8 199 457.5C208.3 470.2 221.4 479.6 236.4 484.4C251.4 489.2 267.5 489.2 282.4 484.3C297.3 479.4 310.4 469.9 319.6 457.2C328.8 444.5 333.8 429.1 333.8 413.4L333.8 64L421.8 64C421.7 71.4 422.4 78.9 423.7 86.2C426.8 102.5 433.1 118.1 442.4 131.9C451.7 145.7 463.7 157.5 477.6 166.5C497.5 179.6 520.8 186.6 544.6 186.6L544.6 274z"/></svg>
+                        <span class="visually-hidden">TikTok</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="social-link text"
+                        href="{{contact.canal_whatsapp}}"
+                      >
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M188.1 318.6C188.1 343.5 195.1 367.8 208.3 388.7L211.4 393.7L198.1 442.3L248 429.2L252.8 432.1C273 444.1 296.2 450.5 319.9 450.5L320 450.5C392.6 450.5 453.3 391.4 453.3 318.7C453.3 283.5 438.1 250.4 413.2 225.5C388.2 200.5 355.2 186.8 320 186.8C247.3 186.8 188.2 245.9 188.1 318.6zM370.8 394C358.2 395.9 348.4 394.9 323.3 384.1C286.5 368.2 261.5 332.6 256.4 325.4C256 324.8 255.7 324.5 255.6 324.3C253.6 321.7 239.4 302.8 239.4 283.3C239.4 264.9 248.4 255.4 252.6 251C252.9 250.7 253.1 250.5 253.3 250.2C256.9 246.2 261.2 245.2 263.9 245.2C266.5 245.2 269.2 245.2 271.5 245.3L272.3 245.3C274.6 245.3 277.5 245.3 280.4 252.1C281.6 255 283.4 259.4 285.3 263.9C288.6 271.9 292 280.2 292.6 281.5C293.6 283.5 294.3 285.8 292.9 288.4C289.5 295.2 286 298.8 283.6 301.4C280.5 304.6 279.1 306.1 281.3 310C296.6 336.3 311.9 345.4 335.2 357.1C339.2 359.1 341.5 358.8 343.8 356.1C346.1 353.5 353.7 344.5 356.3 340.6C358.9 336.6 361.6 337.3 365.2 338.6C368.8 339.9 388.3 349.5 392.3 351.5C393.1 351.9 393.8 352.2 394.4 352.5C397.2 353.9 399.1 354.8 399.9 356.1C400.8 358 400.8 366 397.5 375.2C394.2 384.5 378.4 392.9 370.8 394zM544 160C544 124.7 515.3 96 480 96L160 96C124.7 96 96 124.7 96 160L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 160zM244.1 457.9L160 480L182.5 397.8C168.6 373.8 161.3 346.5 161.3 318.5C161.4 231.1 232.5 160 319.9 160C362.3 160 402.1 176.5 432.1 206.5C462 236.5 480 276.3 480 318.7C480 406.1 407.3 477.2 319.9 477.2C293.3 477.2 267.2 470.5 244.1 457.9z"/></svg>
+                        <span class="visually-hidden">Instagram</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12 col-md-3">
+                <div
+                  class="footer-widget footer-widget-menu"
+                  data-aos="fade-up"
+                  data-aos-anchor=".footer-top"
+                >
+                  <div class="widget-heading heading text-22">Canal Whatsapp</div>
+                  <ul class="footer-menu list-unstyled">
+                    <li>
+                      <a
+                        href="mailto:consulo@yourcompany.com "
+                        class="text text-18 link"
+                        aria-label="Email"
+                      >
+                        {{contact.email}}
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="tel:+1 (437) 555-0198"
+                        class="text text-18 link"
+                        aria-label="Phone number"
+                      >
+                        {{contact.phone}}
+                      </a>
+                    </li>
+                    <!-- <li class="text text-18">
+                      123 Maple Avenue, Toronto, ON M5H 2N2, Canada
+                    </li> -->
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="container-fluid">
+            <div class="row footer-bottom-row">
+              <div class="col-12 col-md-6 col-lg-6">
+                <div class="footer-copyright text text-16">
+                  Copyright ©<span class="current-year"></span> SpreeThemes. All
+                  rights reserved.
+                </div>
+              </div>
+              <div class="col-12 col-md-6 col-lg-6">
+                <ul class="footer-menu footer-policies list-unstyled">
+                  <li>
+                    <a
+                      href="privacy-policy.html"
+                      class="text text-16 link"
+                      aria-label="Privacy Policy"
+                    >
+                      Privacy Policy
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="faq.html"
+                      class="text text-16 link"
+                      aria-label="FAQ"
+                    >
+                      Faqs
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="contact.html"
+                      class="text text-16 link"
+                      aria-label="FAQ"
+                    >
+                      Contact
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal and Drawer Overlay -->
+    <drawer-opener id="drawer-overlay"></drawer-opener>
+
+    <!-- Scroll to Top Button -->
+    <scroll-top>
+      <div class="scroll-to-top">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m4.5 15.75 7.5-7.5 7.5 7.5"
+          />
+        </svg>
+      </div>
+    </scroll-top>
+
+    <!-- all js -->
+    <script src="{% static 'assets/js/vendor.js' %}" defer></script>
+    <script src="{% static 'assets/js/main.js' %}" defer></script>
+    <script src="{% static 'assets/js/custom.js' %}" defer></script>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.3.4/dist/sweetalert2.all.min.js"></script>
+
+  </body>
+
+  <!-- Mirrored from consulo-html.vercel.app/html/index-7.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 17 Jun 2026 11:09:03 GMT -->
+</html>

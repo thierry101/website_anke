@@ -1,0 +1,81 @@
+{% extends "base.html" %} {% load static %} {% load i18n %}
+<!-- Banner -->
+{% block content %}
+
+<!-- Main -->
+<main>
+  <!-- Page Banner -->
+  <div class="page-banner overlay">
+    <picture class="media media-bg">
+      <source
+        media="(max-width: 575px)"
+        srcset="{% static 'assets/img/banner/page-banner-575.jpg' %}"
+      />
+      <source
+        media="(max-width: 991px)"
+        srcset="{% static 'assets/img/banner/page-banner-991.jpg' %}"
+      />
+      <img
+        src="{{image.functionality_img.url}}"
+        width="1920"
+        height="520"
+        loading="eager"
+        alt="Page Banner Image"
+      />
+    </picture>
+    <div class="page-banner-content">
+      <div class="container text-center">
+        <h1 class="heading text-80 fw-700" data-aos="fade-up">
+          Fonctionnalités
+        </h1>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multicolmun -->
+  <div class="multicolumn multicolumn-page mt-100">
+    <div class="container">
+      <div class="multicolumn-inner">
+        <div class="row product-grid">
+          {% for service in services %}
+          <div class="col-xl-4 col-md-6 col-12" data-aos="fade-up">
+            <a
+              class="multicolumn-card"
+              href="service-details.html"
+              aria-label="View Service Details"
+            >
+              <div class="card-icon">
+                <svg
+                  class="icon-40"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 40 40"
+                  fill="none"
+                >
+                  <img src="{{service.image.url}}" alt="">
+                  <defs>
+                    <clipPath id="clip0_9088_5407">
+                      <rect width="40" height="40" fill="CurrentColor" />
+                    </clipPath>
+                  </defs>
+                </svg>
+              </div>
+              <h2 class="heading text-28">{{service.title}}</h2>
+              <div class="text text-16">
+                {{service.description|safe}}
+              </div>
+            </a>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Plan -->
+  <!-- <div class="pricing-plan pricing-plan-page mt-1 section-padding">
+    
+  </div> -->
+</main>
+{% endblock %}

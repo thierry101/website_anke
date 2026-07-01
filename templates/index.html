@@ -1,0 +1,496 @@
+{% extends "base.html" %} {% load static %} {% load i18n %}
+<!-- Banner -->
+{% block content %}
+
+<!-- Main -->
+<main>
+  <!-- Hero Banner -->
+  <div class="hero-slider hero-banner-2 about-us-2">
+    <div class="banner-wrapper-100vh">
+      <picture class="media media-bg d-flex overlay">
+        <source
+          media="(max-width: 575px)"
+          srcset="{% static 'assets/img/slider/hero-3-575.jpg' %}"
+        />
+        <source
+          media="(max-width: 991px)"
+          srcset="{% static 'assets/img/slider/hero-3-991.jpg' %}"
+        />
+        <img
+          src="{{setting_f.banner.url}}"
+          width="1920"
+          height="1440"
+          loading="lazy"
+          alt="Hero Image"
+        />
+      </picture>
+      <div class="content-absolute">
+        <div class="container-fluid d-flex align-items-end height-100">
+          <div class="content-box">
+            <h2 class="heading text-64" data-aos="fade-down">
+              {{setting.title}}
+            </h2>
+            <div
+              class="section-headings section-headings-horizontal"
+              data-aos="fade-up"
+            >
+              <div class="section-headings-left">
+                <p class="text text-18 text-primary">
+                  {{setting.description|safe}}
+                </p>
+              </div>
+              <a
+                href="{{contact.canal_whatsapp}}"
+                class="button button--secondary"
+                aria-label="hero button"
+              >
+                Rejoindre notre canal Whatsapp
+                <span class="svg-wrapper">
+                  <svg
+                    class="icon-20"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M13.3365 7.84518L6.16435 15.0173L4.98584 13.8388L12.158 6.66667H5.83652V5H15.0032V14.1667H13.3365V7.84518Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Working Process -->
+  <div class="working-process recent-project has-video mt-100">
+    <div class="container">
+      <div class="section-headings headings-width text-center">
+        <div class="subheading text-20 subheading-bg" data-aos="fade-up">
+          <svg
+            class="icon icon-14"
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+          >
+            <g clip-path="url(#clip0_9088_4143)">
+              <path
+                d="M8.71401 5.28599C11.7514 5.4205 14 5.9412 14 7C14 8.0588 11.7514 8.5795 8.71401 8.71401C8.5795 11.7514 8.0588 14 7 14C5.9412 14 5.4205 11.7514 5.28599 8.71401C2.2486 8.5795 -1.33117e-07 8.0588 0 7C4.62818e-08 5.94119 2.2486 5.4205 5.28599 5.28599C5.4205 2.2486 5.9412 0 7 0C8.0588 0 8.5795 2.2486 8.71401 5.28599Z"
+                fill="CurrentColor"
+              />
+            </g>
+            <defs>
+              <clipPath>
+                <rect width="14" height="14" fill="CurrentColor" />
+              </clipPath>
+            </defs>
+          </svg>
+          <span>Pourquoi nous choisir?</span>
+          <svg
+            class="icon icon-14"
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+          >
+            <g clip-path="url(#clip0_9088_4143)">
+              <path
+                d="M8.71401 5.28599C11.7514 5.4205 14 5.9412 14 7C14 8.0588 11.7514 8.5795 8.71401 8.71401C8.5795 11.7514 8.0588 14 7 14C5.9412 14 5.4205 11.7514 5.28599 8.71401C2.2486 8.5795 -1.33117e-07 8.0588 0 7C4.62818e-08 5.94119 2.2486 5.4205 5.28599 5.28599C5.4205 2.2486 5.9412 0 7 0C8.0588 0 8.5795 2.2486 8.71401 5.28599Z"
+                fill="CurrentColor"
+              />
+            </g>
+            <defs>
+              <clipPath>
+                <rect width="14" height="14" fill="CurrentColor" />
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+        <h2 class="heading text-50" data-aos="fade-up" data-aos-delay="100">
+          Gérez votre activité simplement
+        </h2>
+      </div>
+      <div class="section-content">
+        <div class="row product-grid">
+          <div class="col-lg-6 col-12">
+            <counter-up class="counter-up d-block">
+              <div class="counter-item" data-aos="fade-right">
+                <div class="counter-headings-horizontal">
+                  <div class="text text-24 fw-500">
+                    Centralisez et pilotez votre activité
+                  </div>
+                </div>
+                <div class="text text-18">
+                  Gérez vos stocks, dépôts, dépenses et votre caisse depuis une
+                  seule plateforme, avec un suivi en temps réel.
+                </div>
+              </div>
+
+              <div
+                class="counter-item"
+                data-aos="fade-right"
+                data-aos-delay="100"
+              >
+                <div class="counter-headings-horizontal">
+                  <div class="text text-24 fw-500">
+                    Développez vos ventes et fidélisez vos clients
+                  </div>
+                </div>
+                <div class="text text-18">
+                  Suivez les achats, créez des promotions, des coupons et
+                  proposez le paiement échelonné pour améliorer l'expérience
+                  client.
+                </div>
+              </div>
+
+              <div
+                class="counter-item"
+                data-aos="fade-right"
+                data-aos-delay="200"
+              >
+                <div class="counter-headings-horizontal">
+                  <div class="text text-24 fw-500">
+                    Boostez votre visibilité
+                  </div>
+                </div>
+                <div class="text text-18">
+                  Mettez vos produits en ligne grâce à un catalogue numérique
+                  accessible 24h/24 et facilitez les ventes sur tous les
+                  supports.
+                </div>
+              </div>
+            </counter-up>
+          </div>
+          <div class="col-lg-6 col-12">
+            <modal-video class="video-wrap">
+              <div class="image radius10" data-aos="fade-left">
+                <img
+                  src="{% static 'assets/img/service/first_img.png' %}"
+                  loading="lazy"
+                  alt="Image"
+                />
+                <div class="content-absolute">
+                  <div
+                    class="flex-banner height-inherit d-flex align-items-center justify-content-center"
+                  >
+                  </div>
+                </div>
+              </div>
+            </modal-video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Who we are -->
+  <div class="hero-banner who-we-are mt-100">
+    <div class="container-fluid">
+      <div class="row align-items-center product-grid">
+        <div class="col-lg-6 col-12">
+          <div class="main-img" data-aos="fade-up">
+            <img
+              src="{% static 'assets/img/why-choose-us/simple.png' %}"
+              width="992"
+              height="717"
+              loading="eager"
+              alt="Image"
+            />
+            <div
+              class="banner-badge svg-wrapper"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            >
+              <svg
+                class="infinite-rotate"
+                viewBox="0 0 179 179"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle cx="89" cy="89" r="60" fill="#20282D" />
+              </svg>
+              <span class="text-abs">N°1</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 col-12">
+          <div class="content section-headings">
+            <div class="subheading text-20 subheading-bg" data-aos="fade-up">
+              <svg
+                class="icon icon-14"
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_9088_4143)">
+                  <path
+                    d="M8.71401 5.28599C11.7514 5.4205 14 5.9412 14 7C14 8.0588 11.7514 8.5795 8.71401 8.71401C8.5795 11.7514 8.0588 14 7 14C5.9412 14 5.4205 11.7514 5.28599 8.71401C2.2486 8.5795 -1.33117e-07 8.0588 0 7C4.62818e-08 5.94119 2.2486 5.4205 5.28599 5.28599C5.4205 2.2486 5.9412 0 7 0C8.0588 0 8.5795 2.2486 8.71401 5.28599Z"
+                    fill="CurrentColor"
+                  />
+                </g>
+                <defs>
+                  <clipPath>
+                    <rect width="14" height="14" fill="CurrentColor" />
+                  </clipPath>
+                </defs>
+              </svg>
+              <span>AnKeCRM</span>
+              <svg
+                class="icon icon-14"
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <g clip-path="url(#clip0_9088_4143)">
+                  <path
+                    d="M8.71401 5.28599C11.7514 5.4205 14 5.9412 14 7C14 8.0588 11.7514 8.5795 8.71401 8.71401C8.5795 11.7514 8.0588 14 7 14C5.9412 14 5.4205 11.7514 5.28599 8.71401C2.2486 8.5795 -1.33117e-07 8.0588 0 7C4.62818e-08 5.94119 2.2486 5.4205 5.28599 5.28599C5.4205 2.2486 5.9412 0 7 0C8.0588 0 8.5795 2.2486 8.71401 5.28599Z"
+                    fill="CurrentColor"
+                  />
+                </g>
+                <defs>
+                  <clipPath>
+                    <rect width="14" height="14" fill="CurrentColor" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </div>
+            <h3
+              class="heading text-center"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              La gestion commerciale ne devrait pas être un casse-tête
+            </h3>
+            <div class="text text-18" data-aos="fade-up" data-aos-delay="150">
+              Trop d'entrepreneurs africains perdent un temps précieux avec des
+              outils fragmentés :
+            </div>
+
+            <ul class="text-lists list-unstyled">
+              <li class="text-item text text-18" data-aos="fade-up">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_9088_5324)">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.81362 13.0268C8.34112 12.7113 7.70994 12.783 7.31911 13.196C6.92886 13.6084 6.89211 14.2431 7.23336 14.6975L10.7334 19.3642C10.9445 19.6453 11.2712 19.8168 11.6229 19.8303C11.9741 19.8431 12.313 19.6972 12.5446 19.4324L20.7113 10.0991C21.1144 9.63883 21.0928 8.94525 20.6623 8.51008C20.2318 8.07492 19.5388 8.04692 19.0739 8.44475L11.5786 14.8696L8.81362 13.0268Z"
+                      fill="white"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M13.9327 0.515625C6.52939 0.515625 0.519531 6.52549 0.519531 13.9288C0.519531 21.3321 6.52939 27.3419 13.9327 27.3419C21.336 27.3419 27.3458 21.3321 27.3458 13.9288C27.3458 6.52549 21.336 0.515625 13.9327 0.515625ZM13.9327 1.68166C20.6921 1.68166 26.1798 7.16938 26.1798 13.9288C26.1798 20.6882 20.6921 26.1759 13.9327 26.1759C7.17329 26.1759 1.68557 20.6882 1.68557 13.9288C1.68557 7.16938 7.17329 1.68166 13.9327 1.68166Z"
+                      fill="CurrentColor"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M9.13872 12.5389C8.42939 12.0658 7.48265 12.1731 6.89698 12.792C6.31073 13.4115 6.25648 14.363 6.76806 15.0449L10.2681 19.7115C10.5848 20.1339 11.0748 20.3905 11.6021 20.4104C12.1295 20.4302 12.6376 20.2109 12.9852 19.8142L21.1519 10.4809C21.7562 9.78965 21.7241 8.74956 21.0784 8.0974C20.4326 7.44465 19.3926 7.40205 18.6961 7.99938L11.5356 14.1366L9.13872 12.5389ZM8.4918 13.5096L11.2562 15.3529C11.4738 15.4976 11.7608 15.4801 11.9597 15.3103L19.455 8.88547C19.6871 8.68597 20.0342 8.70055 20.2495 8.91814C20.4647 9.13514 20.4752 9.48222 20.274 9.71264L12.1073 19.046C11.9912 19.1778 11.8221 19.2513 11.6459 19.2443C11.4703 19.2379 11.307 19.1521 11.2014 19.0116L7.7014 14.3449C7.53106 14.1174 7.54913 13.8006 7.74455 13.5941C7.93938 13.3876 8.25497 13.3521 8.4918 13.5096Z"
+                      fill="CurrentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath>
+                      <rect width="28" height="28" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                📊 Un fichier Excel pour le stock qui n'est jamais à jour
+              </li>
+              <li class="text-item text text-18" data-aos="fade-up">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_9088_5324)">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.81362 13.0268C8.34112 12.7113 7.70994 12.783 7.31911 13.196C6.92886 13.6084 6.89211 14.2431 7.23336 14.6975L10.7334 19.3642C10.9445 19.6453 11.2712 19.8168 11.6229 19.8303C11.9741 19.8431 12.313 19.6972 12.5446 19.4324L20.7113 10.0991C21.1144 9.63883 21.0928 8.94525 20.6623 8.51008C20.2318 8.07492 19.5388 8.04692 19.0739 8.44475L11.5786 14.8696L8.81362 13.0268Z"
+                      fill="white"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M13.9327 0.515625C6.52939 0.515625 0.519531 6.52549 0.519531 13.9288C0.519531 21.3321 6.52939 27.3419 13.9327 27.3419C21.336 27.3419 27.3458 21.3321 27.3458 13.9288C27.3458 6.52549 21.336 0.515625 13.9327 0.515625ZM13.9327 1.68166C20.6921 1.68166 26.1798 7.16938 26.1798 13.9288C26.1798 20.6882 20.6921 26.1759 13.9327 26.1759C7.17329 26.1759 1.68557 20.6882 1.68557 13.9288C1.68557 7.16938 7.17329 1.68166 13.9327 1.68166Z"
+                      fill="CurrentColor"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M9.13872 12.5389C8.42939 12.0658 7.48265 12.1731 6.89698 12.792C6.31073 13.4115 6.25648 14.363 6.76806 15.0449L10.2681 19.7115C10.5848 20.1339 11.0748 20.3905 11.6021 20.4104C12.1295 20.4302 12.6376 20.2109 12.9852 19.8142L21.1519 10.4809C21.7562 9.78965 21.7241 8.74956 21.0784 8.0974C20.4326 7.44465 19.3926 7.40205 18.6961 7.99938L11.5356 14.1366L9.13872 12.5389ZM8.4918 13.5096L11.2562 15.3529C11.4738 15.4976 11.7608 15.4801 11.9597 15.3103L19.455 8.88547C19.6871 8.68597 20.0342 8.70055 20.2495 8.91814C20.4647 9.13514 20.4752 9.48222 20.274 9.71264L12.1073 19.046C11.9912 19.1778 11.8221 19.2513 11.6459 19.2443C11.4703 19.2379 11.307 19.1521 11.2014 19.0116L7.7014 14.3449C7.53106 14.1174 7.54913 13.8006 7.74455 13.5941C7.93938 13.3876 8.25497 13.3521 8.4918 13.5096Z"
+                      fill="CurrentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath>
+                      <rect width="28" height="28" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                📓 Un carnet papier pour les ventes qui se perd ou s'abîme
+              </li>
+              <li class="text-item text text-18" data-aos="fade-up">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_9088_5324)">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.81362 13.0268C8.34112 12.7113 7.70994 12.783 7.31911 13.196C6.92886 13.6084 6.89211 14.2431 7.23336 14.6975L10.7334 19.3642C10.9445 19.6453 11.2712 19.8168 11.6229 19.8303C11.9741 19.8431 12.313 19.6972 12.5446 19.4324L20.7113 10.0991C21.1144 9.63883 21.0928 8.94525 20.6623 8.51008C20.2318 8.07492 19.5388 8.04692 19.0739 8.44475L11.5786 14.8696L8.81362 13.0268Z"
+                      fill="white"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M13.9327 0.515625C6.52939 0.515625 0.519531 6.52549 0.519531 13.9288C0.519531 21.3321 6.52939 27.3419 13.9327 27.3419C21.336 27.3419 27.3458 21.3321 27.3458 13.9288C27.3458 6.52549 21.336 0.515625 13.9327 0.515625ZM13.9327 1.68166C20.6921 1.68166 26.1798 7.16938 26.1798 13.9288C26.1798 20.6882 20.6921 26.1759 13.9327 26.1759C7.17329 26.1759 1.68557 20.6882 1.68557 13.9288C1.68557 7.16938 7.17329 1.68166 13.9327 1.68166Z"
+                      fill="CurrentColor"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M9.13872 12.5389C8.42939 12.0658 7.48265 12.1731 6.89698 12.792C6.31073 13.4115 6.25648 14.363 6.76806 15.0449L10.2681 19.7115C10.5848 20.1339 11.0748 20.3905 11.6021 20.4104C12.1295 20.4302 12.6376 20.2109 12.9852 19.8142L21.1519 10.4809C21.7562 9.78965 21.7241 8.74956 21.0784 8.0974C20.4326 7.44465 19.3926 7.40205 18.6961 7.99938L11.5356 14.1366L9.13872 12.5389ZM8.4918 13.5096L11.2562 15.3529C11.4738 15.4976 11.7608 15.4801 11.9597 15.3103L19.455 8.88547C19.6871 8.68597 20.0342 8.70055 20.2495 8.91814C20.4647 9.13514 20.4752 9.48222 20.274 9.71264L12.1073 19.046C11.9912 19.1778 11.8221 19.2513 11.6459 19.2443C11.4703 19.2379 11.307 19.1521 11.2014 19.0116L7.7014 14.3449C7.53106 14.1174 7.54913 13.8006 7.74455 13.5941C7.93938 13.3876 8.25497 13.3521 8.4918 13.5096Z"
+                      fill="CurrentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath>
+                      <rect width="28" height="28" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                📱 Un WhatsApp pour les clients dont les infos se dispersent
+              </li>
+              <li class="text-item text text-18" data-aos="fade-up">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                >
+                  <g clip-path="url(#clip0_9088_5324)">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.81362 13.0268C8.34112 12.7113 7.70994 12.783 7.31911 13.196C6.92886 13.6084 6.89211 14.2431 7.23336 14.6975L10.7334 19.3642C10.9445 19.6453 11.2712 19.8168 11.6229 19.8303C11.9741 19.8431 12.313 19.6972 12.5446 19.4324L20.7113 10.0991C21.1144 9.63883 21.0928 8.94525 20.6623 8.51008C20.2318 8.07492 19.5388 8.04692 19.0739 8.44475L11.5786 14.8696L8.81362 13.0268Z"
+                      fill="white"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M13.9327 0.515625C6.52939 0.515625 0.519531 6.52549 0.519531 13.9288C0.519531 21.3321 6.52939 27.3419 13.9327 27.3419C21.336 27.3419 27.3458 21.3321 27.3458 13.9288C27.3458 6.52549 21.336 0.515625 13.9327 0.515625ZM13.9327 1.68166C20.6921 1.68166 26.1798 7.16938 26.1798 13.9288C26.1798 20.6882 20.6921 26.1759 13.9327 26.1759C7.17329 26.1759 1.68557 20.6882 1.68557 13.9288C1.68557 7.16938 7.17329 1.68166 13.9327 1.68166Z"
+                      fill="CurrentColor"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M9.13872 12.5389C8.42939 12.0658 7.48265 12.1731 6.89698 12.792C6.31073 13.4115 6.25648 14.363 6.76806 15.0449L10.2681 19.7115C10.5848 20.1339 11.0748 20.3905 11.6021 20.4104C12.1295 20.4302 12.6376 20.2109 12.9852 19.8142L21.1519 10.4809C21.7562 9.78965 21.7241 8.74956 21.0784 8.0974C20.4326 7.44465 19.3926 7.40205 18.6961 7.99938L11.5356 14.1366L9.13872 12.5389ZM8.4918 13.5096L11.2562 15.3529C11.4738 15.4976 11.7608 15.4801 11.9597 15.3103L19.455 8.88547C19.6871 8.68597 20.0342 8.70055 20.2495 8.91814C20.4647 9.13514 20.4752 9.48222 20.274 9.71264L12.1073 19.046C11.9912 19.1778 11.8221 19.2513 11.6459 19.2443C11.4703 19.2379 11.307 19.1521 11.2014 19.0116L7.7014 14.3449C7.53106 14.1174 7.54913 13.8006 7.74455 13.5941C7.93938 13.3876 8.25497 13.3521 8.4918 13.5096Z"
+                      fill="CurrentColor"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath>
+                      <rect width="28" height="28" fill="white" />
+                    </clipPath>
+                  </defs>
+                </svg>
+                💰 Des dépenses non tracées qui brouillent la trésorerie
+              </li>
+            </ul>
+            <br>
+            <div class="text text-18" data-aos="fade-up" data-aos-delay="150">
+              Résultat ? Écarts d'inventaire, clients oubliés, opportunités
+              manquées, décisions à l'aveugle. <br />
+              <b>AnKeCRM</b> change tout cela. Une seule plateforme, toutes vos
+              données synchronisées, disponibles à tout moment, depuis n'importe
+              quel appareil.
+            </div>
+
+            <div
+              class="hero-button-wrap buttons"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <a
+                href="https://ankecrm.app/"
+                class="button button--primary"
+                aria-label="hero button"
+              >
+                Essayer AnKeCRM
+                <span class="svg-wrapper">
+                  <svg
+                    class="icon-20"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M13.3365 7.84518L6.16435 15.0173L4.98584 13.8388L12.158 6.66667H5.83652V5H15.0032V14.1667H13.3365V7.84518Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scrolling Text -->
+  <div class="running-content has-large-text has-bg py-5 mt-100">
+    <div class="content-inner">
+      <div class="content-lists running-animation">
+        <div class="content-item">
+          {% for trust in trusts %}
+          <div class="heading text-80">{{trust.name}}</div>
+          <div class="image-logo">
+            <img
+              src="{{trust.price_img.url}}"
+              alt="Consulo Logo"
+              width="80"
+              height="80"
+            />
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="section-contact-form without-box-shadow section-padding"></div>
+</main>
+
+{% endblock %}
