@@ -9,11 +9,11 @@
     <picture class="media media-bg">
       <source
         media="(max-width: 575px)"
-        srcset="{% static 'assets/img/banner/page-banner-575.jpg' %}"
+        srcset="{% static 'assets/img/banner/575.png' %}"
       />
       <source
         media="(max-width: 991px)"
-        srcset="{% static 'assets/img/banner/page-banner-991.jpg' %}"
+        srcset="{% static 'assets/img/banner/991.png' %}"
       />
       <img
         src="{{image.functionality_img.url}}"
@@ -41,7 +41,7 @@
           <div class="col-xl-4 col-md-6 col-12" data-aos="fade-up">
             <a
               class="multicolumn-card"
-              href="service-details.html"
+              href="javascript:void(0)"
               aria-label="View Service Details"
             >
               <div class="card-icon">
@@ -63,7 +63,7 @@
               </div>
               <h2 class="heading text-28">{{service.title}}</h2>
               <div class="text text-16">
-                {{service.description|safe}}
+                {{service.description|truncatewords:60|safe}}
               </div>
             </a>
           </div>
@@ -74,8 +74,73 @@
   </div>
 
   <!-- Pricing Plan -->
-  <!-- <div class="pricing-plan pricing-plan-page mt-1 section-padding">
-    
-  </div> -->
+  <div class="pricing-plan pricing-plan-page mt-1 section-padding">
+    <div class="media media-bg">
+      <img
+            src="{% static 'assets/img/slider/slider-bg.jpg' %}"
+            alt="slider background"
+            width="1920"
+            height="100"
+            loading="eager"
+          >
+    </div>
+    <div class="container">
+      <div class="section-headings text-center">
+        <div class="subheading text-20 subheading-bg" data-aos="fade-up">
+          <svg
+            class="icon icon-14"
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+          >
+            <g clip-path="url(#clip0_9088_4143)">
+              <path
+                d="M8.71401 5.28599C11.7514 5.4205 14 5.9412 14 7C14 8.0588 11.7514 8.5795 8.71401 8.71401C8.5795 11.7514 8.0588 14 7 14C5.9412 14 5.4205 11.7514 5.28599 8.71401C2.2486 8.5795 -1.33117e-07 8.0588 0 7C4.62818e-08 5.94119 2.2486 5.4205 5.28599 5.28599C5.4205 2.2486 5.9412 0 7 0C8.0588 0 8.5795 2.2486 8.71401 5.28599Z"
+                fill="CurrentColor"
+              />
+            </g>
+            <defs>
+              <clipPath>
+                <rect width="14" height="14" fill="CurrentColor" />
+              </clipPath>
+            </defs>
+          </svg>
+          <span>Catalogue</span>
+          <svg
+            class="icon icon-14"
+            xmlns="http://www.w3.org/2000/svg"
+            width="14"
+            height="14"
+            viewBox="0 0 14 14"
+            fill="none"
+          >
+            <g clip-path="url(#clip0_9088_4143)">
+              <path
+                d="M8.71401 5.28599C11.7514 5.4205 14 5.9412 14 7C14 8.0588 11.7514 8.5795 8.71401 8.71401C8.5795 11.7514 8.0588 14 7 14C5.9412 14 5.4205 11.7514 5.28599 8.71401C2.2486 8.5795 -1.33117e-07 8.0588 0 7C4.62818e-08 5.94119 2.2486 5.4205 5.28599 5.28599C5.4205 2.2486 5.9412 0 7 0C8.0588 0 8.5795 2.2486 8.71401 5.28599Z"
+                fill="CurrentColor"
+              />
+            </g>
+            <defs>
+              <clipPath>
+                <rect width="14" height="14" fill="CurrentColor" />
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+        <button class="heading text-50" data-aos="fade-up" onclick="downloadCatalog()">
+          Télécharger notre catalogue pour découvrir toutes nos fonctionnalités
+        </button>
+
+      </div>
+    </div>
+  </div>
 </main>
+
+<script>
+  function downloadCatalog() {
+      window.open("{{ catalog.url }}", "_blank");
+  }
+</script>
 {% endblock %}

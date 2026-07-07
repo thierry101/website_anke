@@ -1,5 +1,6 @@
 from django.shortcuts import render
 
+from contactAbout.models import ContactAbout
 from home.models import AllServices, SettingForm
 from others.models import TrustUs
 
@@ -21,10 +22,11 @@ def indexHome(request):
 
 
 def functionalities(request):
-    # setting = SettingForm.objects.filter().first()
+    catalog = ContactAbout.objects.all().first().catalogue
     services = AllServices.objects.all()
     context = {
         "services": services,
+        "catalog": catalog
     }
     
     return render(request, 'functionalities.html', context)

@@ -25,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'sy-6n3@qp_s0&vrg7r_y=o3ok109$zrt8$p9z+ct%dc0ssf(@8'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = True
 
 ALLOWED_HOSTS = ['ankecrm.com', 'www.ankecrm.com', 'localhost', '127.0.0.1']
 
@@ -123,13 +123,13 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
-STATIC_URL = 'static/'
-STATIC_ROOT = os.path.join(BASE_DIR, "static/")
+STATIC_URL = '/static-site/'
+STATIC_ROOT = os.path.join(BASE_DIR, "static-site/")
 MEDIA_ROOT = os.path.join(BASE_DIR, "media")
 MEDIA_URL = '/media/'
 
 STATICFILES_DIRS = (
-    os.path.join(BASE_DIR, "static", "static_files"),
+    os.path.join(BASE_DIR, "static-site", "static_files"),
 )
 
 # Configuration CKEditor (optionnel mais recommandé)
@@ -150,10 +150,16 @@ CKEDITOR_CONFIGS = {
     }
 }
 
-SECURE_HSTS_SECONDS = 31536000  # 1 year
-SECURE_HSTS_INCLUDE_SUBDOMAINS = True
-SECURE_HSTS_PRELOAD = True
-SECURE_SSL_REDIRECT = True
-SESSION_COOKIE_SECURE = True
-CSRF_COOKIE_SECURE = True
+# SECURE_HSTS_SECONDS = 31536000  # 1 year
+# SECURE_HSTS_INCLUDE_SUBDOMAINS = True
+# SECURE_HSTS_PRELOAD = True
+# SECURE_SSL_REDIRECT = True
+# SESSION_COOKIE_SECURE = True
+# CSRF_COOKIE_SECURE = True
+# # Dit à Django de faire confiance au header HTTPS envoyé par Nginx
+# SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+# SECURE_HSTS_SECONDS = 31536000
+# # Personnaliser les noms des cookies pour ne pas entrer en conflit avec l'API
+# SESSION_COOKIE_NAME = 'website_sessionid'
+# CSRF_COOKIE_NAME = 'website_csrftoken'
 

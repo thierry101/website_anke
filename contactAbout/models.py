@@ -9,8 +9,13 @@ class ContactAbout(models.Model):
     whatsapp = models.URLField(max_length=200, blank=True, null=True)
     tiktok = models.URLField(max_length=200, blank=True, null=True)
     canal_whatsapp = models.URLField(max_length=200, blank=True, null=True)
+    catalogue = models.FileField(upload_to='catalogue/', blank=True, null=True)
     created_at = models.DateTimeField(auto_now_add=True, verbose_name="Créé le")
     updated_at = models.DateTimeField(auto_now=True, verbose_name="Mis à jour le")
+    
+    class Meta:
+        verbose_name = "Contact et à propos"
+        verbose_name_plural = "Contact et à propos"
     
 
 class Message(models.Model):
